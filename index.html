@@ -392,7 +392,74 @@ font-size: 18px;
 </tr> 
 </tbody> 
 </table>
-
+<body bgcolor="#87CEFA"> 
+<center><h1> Formularz o zaległościachzaproponowany przez nauczyciela</h1></center> 
+<form enctype="text/plain" action="mailto:mkryniew@wp.pl" subject="formularz_dane" method="Post"> 
+<TABLE> 
+ <TR height="100"> 
+<TD width="500"> 
+<b>Imię</b>&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp 
+&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp<input name="imie" size="22"> 
+<br><br> 
+<b>Drugieimię</b>&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp 
+&nbsp&nbsp&nbsp&nbsp<input name="drugie" size="22"> 
+<br><br> 
+<b>Nazwisko</b>&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp<input 
+name="nazwisko" size="22"> 
+<br><br> 
+<b>Pseudonimartystyczny</b>&nbsp&nbsp<input name="login" size="22"><nobr><br> 
+</TD> 
+<TD width="300" > 
+<center><fontsize="5" color="red"><b>Podaj środek lokomacji dojazdu do 
+pracy</b></font></center><br> 
+<center><select> 
+<option value="1">1</option> 
+<option value="2">2</option> 
+<option value="3">3</option> 
+<option value="4">4</option>
+<option value="5">5</option> 
+<option value="6">6</option> 
+</select></center> 
+</TD> 
+<TD width="500">Jaka jest pana opinia tej pracy ? 
+<br><br> 
+<input type="checkbox" name="ciastko" value="k"> dobra 
+<br><br> 
+<input type="checkbox" name="ciastko" value="m"> zła
+<br><br> 
+<input type="checkbox" name="ciastko" value="inna"> INNE 
+<br><br><br> 
+ 
+<nobr>Jeśli zaznaczył pan INNE to prosze o podanie pańskiej oceny<br>wpisz swoją szczerą opinie. Maks: 
+100<br>znaków</nobr> 
+<br><br> 
+<input name="inna" size="25" maxlength="100"> 
+</TD> 
+</TR> 
+ <TR height="200"> 
+<TD><nobr>Czy umiesz programować?</nobr> 
+<br><br> 
+<inputtype="radio" name="pyt3" value="tak"> Tak 
+<br><br> 
+<inputtype="radio" name="pyt3" value="nie"> Nie   
+<br><br> 
+<inputtype="radio" name="pyt3" value="tak"> Nie wiem  <br><br><b> W polu poniżej <br>Wpisz opinię 
+na temat pogody</b><textareacols="50" rows="4"></textarea></TD> 
+<TD>podaj czas  &nbsp&nbsp&nbsp&nbsp<inputtype="time"><br> 
+                              podaj datę  &nbsp&nbsp&nbsp&nbsp&nbsp<inputtype="date"><br> 
+                              wybierz kolor  &nbsp&nbsp<inputtype="color"><br></TD> 
+<TD>  jaka jest wilgotność   <inputtype="range"><br> 
+                                 Proszę czekać...&nbsp&nbsp&nbsp&nbsp<progress>Proszę 
+czekać...</progress></TD> 
+</TR> 
+ <TR height="100"> 
+<TD><buttononclick="alert('A kuku')" style="height:80px;width:300px">Przycisk 
+niespodzianka</button></TD> 
+<TD><nobr><input type="reset" value="Reset" style="height:80px; width:150px"></TD> 
+<TD><input type="submit" value"=Wyślijformularz" style="height:80px; width:150px"></TD> 
+</TR> 
+</TABLE> 
+</form> 
 
 
 
