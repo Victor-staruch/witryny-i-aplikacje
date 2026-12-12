@@ -392,74 +392,205 @@ font-size: 18px;
 </tr> 
 </tbody> 
 </table>
-<body bgcolor="#87CEFA"> 
-<center><h1> Formularz o zaległościachzaproponowany przez nauczyciela</h1></center> 
-<form enctype="text/plain" action="mailto:mkryniew@wp.pl" subject="formularz_dane" method="Post"> 
-<TABLE> 
- <TR height="100"> 
-<TD width="500"> 
-<b>Imię</b>&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp 
-&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp<input name="imie" size="22"> 
-<br><br> 
-<b>Drugieimię</b>&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp 
-&nbsp&nbsp&nbsp&nbsp<input name="drugie" size="22"> 
-<br><br> 
-<b>Nazwisko</b>&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp<input 
-name="nazwisko" size="22"> 
-<br><br> 
-<b>Pseudonimartystyczny</b>&nbsp&nbsp<input name="login" size="22"><nobr><br> 
-</TD> 
-<TD width="300" > 
-<center><fontsize="5" color="red"><b>Podaj środek lokomacji dojazdu do 
-pracy</b></font></center><br> 
-<center><select> 
-<option value="1">1</option> 
-<option value="2">2</option> 
-<option value="3">3</option> 
-<option value="4">4</option>
-<option value="5">5</option> 
-<option value="6">6</option> 
-</select></center> 
-</TD> 
-<TD width="500">Jaka jest pana opinia tej pracy ? 
-<br><br> 
-<input type="checkbox" name="ciastko" value="k"> dobra 
-<br><br> 
-<input type="checkbox" name="ciastko" value="m"> zła
-<br><br> 
-<input type="checkbox" name="ciastko" value="inna"> INNE 
-<br><br><br> 
- 
-<nobr>Jeśli zaznaczył pan INNE to prosze o podanie pańskiej oceny<br>wpisz swoją szczerą opinie. Maks: 
-100<br>znaków</nobr> 
-<br><br> 
-<input name="inna" size="25" maxlength="100"> 
-</TD> 
-</TR> 
- <TR height="200"> 
-<TD><nobr>Czy umiesz programować?</nobr> 
-<br><br> 
-<inputtype="radio" name="pyt3" value="tak"> Tak 
-<br><br> 
-<inputtype="radio" name="pyt3" value="nie"> Nie   
-<br><br> 
-<inputtype="radio" name="pyt3" value="tak"> Nie wiem  <br><br><b> W polu poniżej <br>Wpisz opinię 
-na temat pogody</b><textareacols="50" rows="4"></textarea></TD> 
-<TD>podaj czas  &nbsp&nbsp&nbsp&nbsp<inputtype="time"><br> 
-                              podaj datę  &nbsp&nbsp&nbsp&nbsp&nbsp<inputtype="date"><br> 
-                              wybierz kolor  &nbsp&nbsp<inputtype="color"><br></TD> 
-<TD>  jaka jest wilgotność   <inputtype="range"><br> 
-                                 Proszę czekać...&nbsp&nbsp&nbsp&nbsp<progress>Proszę 
-czekać...</progress></TD> 
-</TR> 
- <TR height="100"> 
-<TD><buttononclick="alert('A kuku')" style="height:80px;width:300px">Przycisk 
-niespodzianka</button></TD> 
-<TD><nobr><input type="reset" value="Reset" style="height:80px; width:150px"></TD> 
-<TD><input type="submit" value"=Wyślijformularz" style="height:80px; width:150px"></TD> 
-</TR> 
-</TABLE> 
-</form> 
+
+
+<style>
+body {
+    font-family: "Times New Roman", serif;
+    font-size: 11px;
+}
+
+form {
+    width: 690px;
+    height: 400px;
+    background-color: #87ceeb;
+    border: 1px solid black;
+    padding: 8px;
+    position: relative;
+}
+
+h2 {
+    text-align: center;
+    font-size: 18px;
+    margin: -5px 0 15px 0;
+}
+
+input[type="text"] {
+    width: 86px;
+    height: 10px;
+}
+
+.lewa {
+    position: absolute;
+    top: 65px;
+    left: 8px;
+}
+
+.lewa label {
+    display: block;
+    margin-bottom: 10px;
+}
+
+.lewa input {
+    position: absolute;
+    left: 99px;
+}
+
+.l1 { top: 0; }
+.l2 { top: 23px; }
+.l3 { top: 46px; }
+.l4 { top: 69px; }
+
+.srodek {
+    position: absolute;
+    top: 88px;
+    left: 310px;
+    text-align: center;
+}
+
+.srodek h3 {
+    color: red;
+    font-size: 14px;
+}
+
+.prawa {
+    position: absolute;
+    top: 30px;
+    right: 15px;
+    width: 215px;
+}
+
+.prawa label {
+    display: block;
+    margin: 8px 0;
+}
+
+.programowanie {
+    position: absolute;
+    top: 185px;
+    left: 8px;
+}
+
+.opis {
+    position: absolute;
+    top: 290px;
+    left: 8px;
+}
+
+.opis textarea {
+    width: 218px;
+    height: 75px;
+}
+
+.czas {
+    position: absolute;
+    top: 250px;
+    left: 295px;
+}
+
+.czas label {
+    display: block;
+    margin-bottom: 5px;
+}
+
+.suwaki {
+    position: absolute;
+    top: 260px;
+    right: 55px;
+}
+
+button {
+    position: absolute;
+    top: 360px;
+    height: 48px;
+    width: 87px;
+}
+
+.b1 {
+    left: 8px;
+    width: 177px;
+}
+
+.b2 {
+    left: 295px;
+}
+
+.b3 {
+    right: 135px;
+}
+</style>
+</head>
+
+<body>
+
+<form>
+
+<h2>Formularz o moich zaległościach </h2>
+
+<div class="lewa">
+    <label>Imię <input class="l1" type="text"></label>
+    <label>Drugie imię <input class="l2" type="text"></label>
+    <label>Nazwisko <input class="l3" type="text"></label>
+    <label>Pseudonim artystyczny <input class="l4" type="text"></label>
+</div>
+
+<div class="srodek">
+    <h3>Poda pan ocene tego projektu <br></h3>
+    <select>
+        <option>1</option>
+        <option>2</option>
+        <option>3</option>
+        <option>4</option>
+        <option>5</option>
+		<option>6</option>
+    </select>
+</div>
+
+<div class="prawa">
+    Jaka jest pana opinia na temat tego projektu?
+    <label><input type="checkbox"> dobra</label>
+    <label><input type="checkbox"> zła</label>
+    <label><input type="checkbox"> INNE</label>
+
+    <p>
+        Jeśli zaznaczył pan INNE to prosze o podanie swoje oceny.
+        Wpisz ciastko poniżej. Maks: 100 znaków
+    </p>
+
+    <input type="text" maxlength="100" style="width: 98px;">
+</div>
+
+<div class="programowanie">
+    <b>Czy umiesz programować?</b><br><br>
+    <label><input type="radio" name="programowanie"> Tak</label><br><br>
+    <label><input type="radio" name="programowanie"> Nie</label><br><br>
+    <label><input type="radio" name="programowanie"> Nie wiem</label>
+</div>
+
+<div class="opis">
+    <b>W polu poniżej<br>Wpisz opinię na temat pogody</b><br>
+    <textarea></textarea>
+</div>
+
+<div class="czas">
+    podaj czas <input type="time"><br>
+    podaj datę <input type="date"><br>
+    wybierz kolor <input type="color">
+</div>
+
+<div class="suwaki">
+    jaki jest wilgotność<br>
+    <input type="range"><br>
+    Przerwę określ.....<br>
+    <input type="range">
+</div>
+
+<button class="b1" type="button">Przycisk nieaktywny</button>
+<button class="b2" type="reset">Reset</button>
+<button class="b3" type="submit">Wyślij pytanie</button>
+
+</form>
+
 
 
 
