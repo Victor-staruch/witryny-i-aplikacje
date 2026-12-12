@@ -394,199 +394,69 @@ font-size: 18px;
 </table>
 
 
-<style>
-body {
-    font-family: "Times New Roman", serif;
-    font-size: 11px;
-}
 
-form {
-    width: 900px;
-    height: 600px;
-    background-color: #87ceeb;
-    border: 1px solid black;
-    padding: 8px;
-    position: relative;
-}
-
-h2 {
-    text-align: center;
-    font-size: 18px;
-    margin: -5px 0 15px 0;
-}
-
-input[type="text"] {
-    width: 86px;
-    height: 10px;
-}
-
-.lewa {
-    position: absolute;
-    top: 65px;
-    left: 8px;
-}
-
-.lewa label {
-    display: block;
-    margin-bottom: 10px;
-}
-
-.lewa input {
-    position: absolute;
-    left: 99px;
-}
-
-.l1 { top: 0; }
-.l2 { top: 23px; }
-.l3 { top: 46px; }
-.l4 { top: 69px; }
-
-.srodek {
-    position: absolute;
-    top: 88px;
-    left: 310px;
-    text-align: center;
-}
-
-.srodek h3 {
-    color: red;
-    font-size: 14px;
-}
-
-.prawa {
-    position: absolute;
-    top: 30px;
-    right: 15px;
-    width: 215px;
-}
-
-.prawa label {
-    display: block;
-    margin: 8px 0;
-}
-
-.programowanie {
-    position: absolute;
-    top: 185px;
-    left: 8px;
-}
-
-.opis {
-    position: absolute;
-    top: 290px;
-    left: 8px;
-}
-
-.opis textarea {
-    width: 218px;
-    height: 75px;
-}
-
-.czas {
-    position: absolute;
-    top: 250px;
-    left: 295px;
-}
-
-.czas label {
-    display: block;
-    margin-bottom: 5px;
-}
-
-.suwaki {
-    position: absolute;
-    top: 260px;
-    right: 55px;
-}
-
-button {
-    position: absolute;
-    top: 360px;
-    height: 48px;
-    width: 87px;
-}
-
-.b1 {
-    left: 8px;
-    width: 177px;
-}
-
-.b2 {
-    left: 295px;
-}
-
-.b3 {
-    right: 135px;
-}
-</style>
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<title>Formularz</title>
 </head>
-
 <body>
 
-<form>
+<form style="background-color: lightskyblue; width:700px; height:400px; padding:8px; border:1px solid black;">
 
-<h2>Formularz o moich zaległościach </h2>
+<h2 style="text-align:center;">Formularz o moich zaległościach </h2>
 
-<div class="lewa">
-    <label>Imię <br><input class="l1" type="text"></label>
-    <label>Drugie imię <br><input class="l2" type="text"></label>
-    <label>Nazwisko <br><input class="l3" type="text"></label>
-    <label>Pseudonim artystyczny <br><input class="l4" type="text"></label>
-</div>
+Imię <input type="text"><br><br>
+Drugie imię <input type="text"><br><br>
+Nazwisko <input type="text"><br><br>
+Pseudonim artystyczny <input type="text"><br><br>
 
-<div class="srodek">
-    <h3>Poda pan ocene tego projektu <br></h3>
-    <select>
-        <option>1</option>
-        <option>2</option>
-        <option>3</option>
-        <option>4</option>
-        <option>5</option>
-		<option>6</option>
-    </select>
-</div>
+<p style="color:red; text-align:center;">
+prosze o podanie oceny tego projektu<br>
+</p>
 
-<div class="prawa">
-    Jaka jest pana opinia na temat tego projektu?
-    <label><input type="checkbox"> dobra</label>
-    <label><input type="checkbox"> zła</label>
-    <label><input type="checkbox"> INNE</label>
+<select>
+<option>1</option>
+<option>2</option>
+<option>3</option>
+<option>4</option>
+<option>5</option>
+<option>6</option>
+</select>
 
-    <p>
-        Jeśli zaznaczył pan INNE to prosze o podanie swojej opinii.
-        Wpisz opinie poniżej. Maks: 100 znaków
-    </p>
+<p>Czy umiesz pan programować?</p>
+<input type="radio" name="programowanie"> Tak<br>
+<input type="radio" name="programowanie"> Nie<br>
+<input type="radio" name="programowanie"> Nie wiem<br><br>
 
-    <input type="text" maxlength="100" style="width: 98px;">
-</div>
+Wpisz opinię na temat pogody<br>
+<textarea rows="4" cols="30"></textarea>
 
-<div class="programowanie">
-    <b>Czy umie pan programować?</b><br><br>
-    <label><input type="radio" name="programowanie"> Tak</label><br><br>
-    <label><input type="radio" name="programowanie"> Nie</label><br><br>
-    <label><input type="radio" name="programowanie"> Nie wiem</label>
-</div>
+<p>Jaka jest pana opinia na temat tej pracy?</p>
+<input type="checkbox"> dobre<br>
+<input type="checkbox"> złe<br>
+<input type="checkbox"> INNE<br><br>
 
-<inputtype="radio" name="pyt3" value="tak"> Nie wiem  <br><br><b> W polu poniżej <br>Wpisz opinię 
-na temat pogody</b><textareacols="50" rows="4"></textarea></TD> 
+Jeśli zaznaczył pan INNE proszę o podanie swojej opinii:<br>
+<input type="text" maxlength="10"><br><br>
 
-<div class="czas">
-    podaj czas <input type="time"><br>
-    podaj datę <input type="date"><br>
-    wybierz kolor <input type="color">
-</div>
+Podaj czas <input type="time"><br>
+Podaj datę <input type="date"><br>
+Wybierz kolor <input type="color"><br><br>
 
-<div class="suwaki">
-    jaki jest wilgotność<br>
-    <input type="range"><br>
-    Przerwę określ.....<br>
-    <input type="range">
-</div>
+Jaka jest wilgotność
+<input type="range"><br>
+Pomiar skali...
+<input type="range"><br><br>
 
-<button class="b2" type="reset">Reset</button>
-<button class="b3" type="submit">Wyślij pytanie</button>
+
+<input type="reset" value="Reset">
+<input type="submit" value="Wyślij prawidłowo">
 
 </form>
+
+
 
 
 
